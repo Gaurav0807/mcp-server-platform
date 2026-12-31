@@ -12,3 +12,4 @@ __pycache__/
 src/datautility/client_test.py
 .python-version
 PLAN.md
+infra/.terraform.lock.hcl
