@@ -7,7 +7,7 @@ from fastmcp.client.transports import StreamableHttpTransport
 
 async def main() -> None:
     transport = StreamableHttpTransport(
-        "http://127.0.0.1:8001/mcp",
+        os.environ.get("URL", "http://127.0.0.1:8001/mcp"),
         headers={"datautility-client-key": f"Bearer {os.environ.get('KEY', '')}"},
     )
     async with Client(transport) as client:
